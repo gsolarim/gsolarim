@@ -2,7 +2,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Jersey+10&size=30&pause=1000&color=217397&center=true&vCenter=true&width=435&lines=Hi!+I'm+Gabriel+Solari!)](https://git.io/typing-svg)
 
-<img src="https://spotify-recently-played-readme.vercel.app/api?user=31o3gx6cdthhhk7g6ycchgbm6es4&count=1" alt="Recently Played on Spotify">
+![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31o3gx6cdthhhk7g6ycchgbm6es4)
 
 <div align="left">
   
